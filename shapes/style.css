@@ -1,0 +1,27 @@
+*{
+   margin: 0;
+   padding:0; 
+}
+html,body{
+    width:100%;
+    width: 100%;
+}
+body{
+    background-color:hsl(53, 68%, 78%);
+   }
+main{
+    display:flex;
+}
+div{
+    height: 200px;
+    width: 200px;
+}
+#box1{
+    background-color:hsl(282, 90%, 32%) ;
+}
+#box2{
+    background-color:hwb(200 4% 6%) ;
+}
+#box3{
+    background-color: hsl(336, 78%, 43%);
+}
